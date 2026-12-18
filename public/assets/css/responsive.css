@@ -1,0 +1,2 @@
+@media(max-width:1200px){.app{grid-template-columns:230px 1fr;height:auto}.right{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}.right .card{flex:1 1 300px}.chat{min-height:80vh}}
+@media(max-width:760px){.app{grid-template-columns:1fr}.sidebar{flex-direction:row;flex-wrap:wrap}.nav{flex-direction:row;flex-wrap:wrap}.spacer,.me{display:none}h1{font-size:28px}.bubble{position:static;width:100%!important;margin:6px 0}.stage{height:auto}.robot{display:none}.msg{max-width:92%}}

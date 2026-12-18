@@ -1,0 +1,30 @@
+
+# Local secrets and environment configuration
+.env
+.env.local
+.env.*.local
+.env.* 
+
+# PHP secrets
+secrets.php
+
+# Runtime uploads and generated files
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Editor / operating system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+.env
+.env.*
+!.env.example
